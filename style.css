@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.temple-first {
+    background-color:black;
+    background-size:cover;
+    height:100vh;
+    text-align: center;
+    padding: 55px;
+
+}
+
+.heading {
+    font-family: "bree serif";
+    font-size: 30px;
+    color: #B89EF5;
+    text-decoration: underline double;
+}
+
+.image-icons {
+    height: 250px;
+    width: 250px;
+    border-radius: 140px;
+           Margin: auto;
+           padding:20px;
+}
+
+.button {
+    height: 40px;
+    width: 120px;
+    background-image: linear-gradient(to right, #E9DDED, #D193E3, #9C40B6, #C40DF8);
+    border-radius: 4px;
+    Display: block;
+        Margin: auto;
+    font-family: "bree serif";
+    border-width: 0px;
+}
+
+.about {
+    background: linear-gradient(#C40FF6, #DDAAEC, #C40FF6)
+}
+
+.ant {
+    background-size: cover;
+    padding: 25px;
+    height:100vh;
+}
+
+.user {
+    color: black;
+    text-decoration: underline double;
+    font-family: "lobster";
+    margin: 25px;
+
+}
+
+
+.heading-about {
+    font-family: "lobster";
+    color: black;
+    text-align: center;
+    padding: 25px;
+}
+
+.para-about {
+    font-family: "bree serif";
+    color: black;
+}
+
+.ordered {
+    list-style-type: circle;
+}
+
+.about-button {
+    height: 40px;
+    width: 120px;
+    background-image: linear-gradient(#1075F1, #6DA5ED);
+    border-radius: 4px;
+    Display: block;
+    font-family: "bree serif";
+    Margin: auto;
+    border-width: 0px;
+}
+
+.ordered-one {
+    list-style-type: none;
+    border-style: solid;
+    border-top-left-radius: 25px;
+    height: 40px;
+    border-bottom-right-radius: 25px;
+    background-image: linear-gradient(to right, #06F1FA, #95F2F6, #06F1FA);
+}
+
+
+.welcome-page {
+    background-image: linear-gradient(to top, #1075F1, #6DA5ED, #FFFFFF);
+    font-family: "Lobster";
+    padding: 55px;
+    height: 100vh;
+    width: 100vh;
+    text-align: center;
+}
+
+.welcome-button {
+    height: 40px;
+    width: 120px;
+    background-image: linear-gradient(#FF05BF, #F6A2EC, #F6A2EC);
+    border-radius: 4px;
+    font-family: "bree serif";
+    border-width: 0px;
+}
+
+.started-image {
+    border-radius: 150px;
+    height: 250px;
+    width: 250px;
+    margin: 150px;
+}
+
+.temple {
+    background-size: cover;
+    background-color: black;
+    height:100vh;
+
+}
+
+.plan {
+    background-image: linear-gradient(#FFFFFF, #A6A6A7);
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+    text-align: center;
+    padding: 35px;
+    color: black;
+    font-family: "Lobster";
+    font-size: 24px;
+}
+
+.start-button {
+    height: 40px;
+    width: 120px;
+    background-image: linear-gradient(#EAF6F6, #0E8589, #1AE4EC);
+    border-radius: 4px;
+    font-family: "bree serif";
+    border-width: 0px;
+    font-size: 14px;
+}
+
+.icons {
+    height: 40px;
+    width: 40px;
+    border-radius: 150px;
+}
+
+.bar {
+    margin-right: auto;
+}
+
+
+.temples-image {
+    height: 15rem;
+    width: 15rem;
+    border-radius: 22px;
+    margin: 55px;
+}
+
+
+.heading-line {
+    background-color: black;
+    background-size: cover;
+    padding: 30px;
+
+
+}
+
+.dog {
+    text-align: center;
+    font-family: "lobster";
+    font-size: 40px;
+    color: #BD36E3;
+
+    margin: 12px;
+}
+
+
+.design {
+    background-image: linear-gradient(#FFFFFF, #A6A6A7, #828992);
+    background-size: cover;
+    margin: 10px;
+
+    padding: 26px;
+}
+
+.lord {
+    font-family: "bree Serif";
+    font-size: 30px;
+    color: #000000;
+}
+
+.land {
+    font-family: "lobster";
+
+}
+
+.bag {
+    color: #540EFC;
+
+}
+
+.view {
+    color: #000000;
+}
+
+
+.detail {
+
+    height: 40px;
+    width: 120px;
+    background-image: linear-gradient(#EAF6F6, #0E8589, #1AE4EC);
+    border-radius: 4px;
+    font-family: "bree serif";
+    border-width: 0px;
+    font-size: 14px;
+
+
+}
